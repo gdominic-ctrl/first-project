@@ -1,0 +1,318 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+a {
+    text-decoration: none;
+    color: #3ca13c;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    align-items: center;
+    top: 0;
+    left: 0;
+    position: fixed;
+    padding: 25px 9px;
+    background-color: rgba(253, 182, 1, 0.911);
+    z-index: 100;
+}
+
+.navbar a:hover {
+    background-color: #ffffff;
+    color: rgb(42, 82, 6);
+    padding: 0.5rem;
+    border-radius: 4px;
+}
+
+
+.navbar .logo {
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 25px;
+}
+
+.navbar ul li {
+    list-style: none;
+    margin-left: 35px;
+}
+
+.navbar ul {
+    display: flex;
+}
+
+.navbar ul li a {
+    font-size: 20px;
+    font-weight: 550;
+    text-transform: uppercase;
+}
+
+.Homepage {
+    display: flex;
+    margin-top: 78px;
+    width: 100%;
+    padding: 40px;
+    background-color: #3ca13c;
+    justify-content: space-between;
+}
+
+
+
+.Home {
+    width: 50%;
+    font-size: 20px;
+}
+
+.Home h1 {
+    margin-bottom: 1rem;
+}
+
+.Home h2 {
+    margin-bottom: 1rem;
+}
+
+.Home p {
+    text-align: justify;
+    line-height: 2rem;
+}
+
+.Domi {
+    width: 30%;
+
+}
+
+.Homepage img {
+    width: 200px;
+    border-radius: 50%;
+}
+
+.About {
+    width: 100%;
+    padding: 25px 9px;
+    margin-bottom: 0.6rem;
+}
+
+.Aboutsec {
+    background-color: rgb(252, 252, 252);
+    padding: 1rem;
+    border-radius: 1rem;
+    box-shadow: 1px 1px 15px rgba(0, 0, 0, 0.2);
+    text-align: justify;
+    font-size: 20px;
+}
+
+.About h1 {
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.Testimonials {
+    width: 100%;
+    padding: 25px 9px;
+}
+
+.Testml {
+    background-color: rgb(252, 252, 252);
+    padding: 1rem;
+    border-radius: 1rem;
+    box-shadow: 1px 1px 15px rgba(0, 0, 0, 0.2);
+    text-align: justify;
+    font-size: 20px;
+}
+
+.Projects {
+    padding: 4rem;
+    width: 100%;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.projectimg {
+    display: grid(3 1frl);
+    justify-content: space-between;
+}
+
+.projectimg img {
+    width: 400px;
+}
+
+.skill {
+    width: 100%;
+    padding: 2rem;
+}
+
+.skill ul {
+    font-size: 20px;
+    padding: 1rem;
+    line-height: 1.5rem;
+    text-align: justify;
+    border-radius: 1rem;
+    box-shadow: 1px 1px 15px rgba(0, 0, 0, 0.2)
+}
+
+
+.contact {
+    background-color: #034108;
+    color: #fff;
+    display: flex;
+    font-size: 26px;
+    height: 12vh;
+    padding: 1rem;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.buttom1 {
+    width: 60%;
+    margin-left: 1rem;
+    text-transform: uppercase;
+}
+
+.buttom2 {
+    width: 40%;
+    margin-left: 1rem;
+}
+
+.Dom {
+    font-size: 1rem;
+    text-transform: capitalize;
+    padding: 1rem;
+    border-radius: 1rem;
+    display: none;
+}
+
+
+/* Responsiveness*/
+
+@media (max-width:400px) {
+    .navbar ul {
+        flex-direction: column;
+        position: absolute;
+        left: 0;
+        background-color: rgba(253, 182, 1, 0.911);
+        padding: 1rem;
+        top: 100px;
+        display: none;
+    }
+
+    li {
+        margin-top: 1rem;
+
+    }
+
+    .Dom {
+        display: flex;
+        cursor: pointer;
+    }
+
+    .navbar ul.active {
+        display: flex
+    }
+
+    .Homepage {
+        width: 400px;
+    }
+
+    .Home {
+        width: 50%;
+        font-size: 10px;
+    }
+
+    .Home h1 {
+        margin-bottom: 1rem;
+        font-size: 16px;
+    }
+
+    .Home h2 {
+        margin-bottom: 1rem;
+        font-size: 14px;
+    }
+
+    .Home p {
+        text-align: justify;
+        line-height: 1.5rem;
+    }
+
+    .Domi {
+        width: 40%;
+
+    }
+
+    .Homepage img {
+        width: 100px;
+        border-radius: 50%;
+    }
+
+    .About p {
+        font-size: 15px;
+        text-align: justify;
+    }
+
+    .About h1 {
+        font-size: 20px;
+    }
+
+    .Testimonials h1 {
+        font-size: 20px;
+         text-align: center;
+    }
+
+    .Testimonials p {
+        font-size: 15px;
+        text-align: justify;
+    }
+
+    .Projects {
+    padding: 2rem;
+    width: 400px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.projectimg {
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.projectimg img {
+    width: 200px;
+    height: auto;
+
+
+}
+
+.skill{
+  width: 400px;
+  padding: 1rem;
+}
+.skill ul{
+    font-size: 15px;
+    padding: 1rem;
+          line-height: 1rem;
+    
+}
+
+.contact {
+    width: 400px;
+    display: flex;
+    font-size: 9.4px;
+    height: 9vh;
+    padding: 0.5rem;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.buttom1 {
+    width: 50%;
+    text-transform: lowercase;
+}
+
+.buttom2 {
+    width:50%;
+}
+}
